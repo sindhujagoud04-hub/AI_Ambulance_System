@@ -23,3 +23,19 @@ print("\nSTUDENT PERFORMANCE")
 
 for i in range(len(students)):
     print(students[i], ":", marks[i])
+
+Expected output
+
+STUDENT DATA ANALYSIS
+---------------------
+Total Students: 5
+Average Marks: 82.0
+Highest Marks: 92
+Lowest Marks: 68
+
+STUDENT PERFORMANCE
+Ravi : 85
+Sita : 92
+Arun : 76
+Priya : 89
+Kiran : 68
